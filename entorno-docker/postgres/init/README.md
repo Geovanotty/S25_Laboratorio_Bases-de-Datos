@@ -8,8 +8,8 @@ Convención de nombres: prefijo numérico de dos dígitos para controlar el
 orden.
 
 ```
-01_esquema.sql   -- CREATE TABLE, constraints, etc.
-02_datos.sql     -- INSERT de datos semilla
+01\\\_esquema.sql   -- CREATE TABLE, constraints, etc.
+02\\\_datos.sql     -- INSERT de datos semilla
 ```
 
 ## Cómo cambiar de práctica
@@ -19,7 +19,7 @@ a otra (nuevo esquema) hay que reiniciar los datos:
 
 ```bash
 docker compose down
-rm -rf ../data/*      # o: sudo rm -rf ../data/* si da permiso denegado
+rm -rf ../data/\\\*      # o: sudo rm -rf ../data/\\\* si da permiso denegado
 # reemplaza aquí los .sql por los de la nueva práctica
 docker compose up -d postgres
 ```
@@ -27,3 +27,4 @@ docker compose up -d postgres
 Si en cambio solo quieres **agregar** tablas o datos sin perder lo que ya
 hay, no uses esta carpeta — corre el script a mano contra la base ya viva
 (ver `../scripts/README.md`).
+
